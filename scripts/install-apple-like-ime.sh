@@ -89,14 +89,17 @@ else
 fi
 
 log "写入 default.custom.yaml（候选数 / Shift 中英）"
+# Use path-style keys so we don't wipe Caps_Lock/Control_* from default.yaml.
+# Replacing the whole switch_key map drops Caps_Lock → uppercase stuck, BackSpace dies.
 cat > "${RIME_DIR}/default.custom.yaml" <<'EOF'
 patch:
   schema_list:
     - schema: rime_ice
   menu/page_size: 9
-  ascii_composer/switch_key:
-    Shift_L: commit_code
-    Shift_R: commit_code
+  ascii_composer/good_old_caps_lock: true
+  ascii_composer/switch_key/Caps_Lock: clear
+  ascii_composer/switch_key/Shift_L: commit_code
+  ascii_composer/switch_key/Shift_R: commit_code
 EOF
 
 # OSD/tray takes schema name first char; latin mode shows "A"
@@ -270,9 +273,47 @@ if [[ -f "${SCRIPT_DIR}/make-macos-tray-icons.py" ]]; then
   gtk-update-icon-cache -f "${HOME}/.local/share/icons/hicolor" 2>/dev/null || true
 fi
 
+# Default AppIndicator size is ~16px (unreadable for 拼/A). Persist 32px.
+# Note: this enlarges all tray icons; fcitx-only enlarge needs a shell patch and is unstable.
+if command -v gsettings >/dev/null 2>&1; then
+  if gsettings list-schemas 2>/dev/null | grep -qx 'org.gnome.shell.extensions.appindicator'; then
+    gsettings set org.gnome.shell.extensions.appindicator icon-size 32 || true
+    gsettings set org.gnome.shell.extensions.appindicator icon-spacing 8 || true
+  fi
+fi
+
 cat > "${FCITX_CONF_DIR}/rime.conf" <<'EOF'
 PreeditInApplication=False
 EOF
+
+# If a previous install enabled Kimpanel, turn it off so classicui
+# (macOS-ime) keeps drawing candidates. Shell Chinese still works via
+# ibusfrontend on X11; Wayland Shell UI may need Kimpanel (style tradeoff).
+if command -v gnome-extensions >/dev/null 2>&1; then
+  gnome-extensions disable kimpanel@kde.org 2>/dev/null || true
+fi
+if command -v gsettings >/dev/null 2>&1; then
+  python3 - <<'PY' 2>/dev/null || true
+import subprocess
+uuid = "kimpanel@kde.org"
+raw = subprocess.check_output(
+    ["gsettings", "get", "org.gnome.shell", "enabled-extensions"], text=True
+).strip()
+items = []
+if raw not in ("@as []", "[]"):
+    inner = raw.strip()
+    if inner.startswith("["):
+        inner = inner[1:-1]
+    for part in inner.split(","):
+        part = part.strip().strip("'\"")
+        if part and part != uuid:
+            items.append(part)
+quoted = ", ".join(f"'{x}'" for x in items)
+subprocess.check_call(
+    ["gsettings", "set", "org.gnome.shell", "enabled-extensions", f"[{quoted}]"]
+)
+PY
+fi
 
 log "停止 fcitx5，写入快捷键与 profile（Shift 只切 Rime 中英，不切 en/雾）"
 pkill -x fcitx5 2>/dev/null || true
@@ -312,10 +353,12 @@ ShowFirstInputMethodInformation=False
 DefaultPageSize=9
 PreloadInputMethod=True
 
-# GNOME IBus panel/kimpanel steals candidate UI → classicui themes won't show
+# ibusfrontend must stay enabled so GNOME Shell UI (Search Light /
+# Overview) can compose Chinese. Disable kimpanel only: when the
+# Kimpanel GNOME extension connects it steals candidate drawing from
+# classicui and the macOS-ime theme disappears.
 [Behavior/DisabledAddons]
 0=kimpanel
-1=ibusfrontend
 EOF
 
 PROFILE="${HOME}/.config/fcitx5/profile"
@@ -338,6 +381,30 @@ if command -v gsettings >/dev/null 2>&1; then
   gsettings set org.gnome.desktop.input-sources sources "[('xkb', 'us')]" 2>/dev/null || true
 fi
 
+# Ubuntu's /etc/xdg/autostart/im-launch.desktop only starts IM on Wayland.
+# On X11 sessions fcitx5 would never auto-start after login — add our own.
+log "写入登录自启（兼容 X11 / Wayland）"
+mkdir -p "${HOME}/.config/autostart"
+cat > "${HOME}/.config/autostart/org.fcitx.Fcitx5.desktop" <<'EOF'
+[Desktop Entry]
+Name=Fcitx 5
+Name[zh_CN]=Fcitx 5
+GenericName=Input Method
+GenericName[zh_CN]=输入法
+Comment=Start Input Method
+Comment[zh_CN]=启动输入法
+Exec=/usr/bin/fcitx5 -d
+Icon=fcitx
+Terminal=false
+Type=Application
+Categories=System;Utility;
+StartupNotify=false
+X-GNOME-Autostart-Notify=false
+X-GNOME-AutoRestart=false
+X-GNOME-Autostart-Phase=Applications
+X-KDE-autostart-after=panel
+EOF
+
 log "启动 fcitx5 并触发 Rime 部署"
 setsid fcitx5 -d >/dev/null 2>&1 < /dev/null &
 sleep 2
@@ -358,4 +425,5 @@ cat <<'EOF'
   5. 候选栏主题为 macOS-ime（浅灰圆角 + 蓝色选中）
 
 验证 Lua: 输入 rq 应能出现当前日期。
+验证 Shell 中文: 打开 Search Light，切到「拼」，应能输入中文。
 EOF

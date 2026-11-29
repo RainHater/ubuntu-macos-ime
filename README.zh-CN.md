@@ -66,6 +66,7 @@ chmod +x scripts/install-apple-like-ime.sh
 ### 验证清单
 
 - [ ] Chrome / VS Code / 终端能输入中文
+- [ ] Search Light / Overview 搜索框能输入中文
 - [ ] 候选栏为浅色横向，选中为蓝色
 - [ ] Shift 切 拼 ↔ A，且不弹 “en / 雾”
 - [ ] `F4` 能看到雾凇拼音
@@ -129,13 +130,16 @@ python3 scripts/make-macos-tray-icons.py
 - Ubuntu **22.04** 或 **24.04**（其他 Debian 系发行版可自行微调）
 - 需要 `sudo` 与网络（apt + 克隆雾凇）
 - 建议启用 GNOME AppIndicator 扩展以显示托盘图标
+- 安装脚本会保留 Fcitx `ibusfrontend`（GNOME Shell / Search Light 可打中文），并禁用 `kimpanel` 以免抢走 `macOS-ime` 候选栏样式
 
 ## 已知限制
 
 - **GNOME Wayland** 下部分系统 GTK4 应用仍可能拒绝第三方输入法；X11 会话通常正常。
+- Wayland 下若 Search Light 候选栏盖不住，可临时启用 [Kimpanel](https://extensions.gnome.org/extension/261/kimpanel/)，但候选外观会改由 Kimpanel 绘制（`macOS-ime` 样式会消失）。
 - 不要同时把 **IBus** 与 **Fcitx5** 都设为活动框架。
 - 无法做到「零注销、所有已打开窗口立刻生效」：图形程序启动时已读入 `*_IM_MODULE`。至少需要注销（或重启）一次。
 - 首次「部署」目前仍可能要在托盘点一次；后续计划进一步自动化。
+- Ubuntu 自带的 `im-launch` **只在 Wayland 下**启动输入法。安装脚本会写入 `~/.config/autostart/org.fcitx.Fcitx5.desktop`，保证 **X11** 登录后也会自动启动 Fcitx5。
 
 ## 参与贡献
 

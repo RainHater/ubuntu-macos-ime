@@ -66,6 +66,7 @@ Then **log out and log back in** once so environment variables and `im-config` t
 ### Checklist
 
 - [ ] Chinese works in Chrome / VS Code / terminal
+- [ ] Chinese works in Search Light / Overview search
 - [ ] Candidate bar is light, horizontal, blue highlight
 - [ ] Shift switches 拼 ↔ A without popping “en / 雾”
 - [ ] `F4` shows 雾凇拼音
@@ -129,13 +130,16 @@ Apps → Fcitx5 → Rime → rime-ice lexicon
 - Ubuntu **22.04** or **24.04** (other Debian-based distros may work with tweaks)
 - `sudo`, network (apt + git clone rime-ice)
 - GNOME AppIndicator extension recommended for the tray icons
+- The installer keeps Fcitx `ibusfrontend` (so Search Light / GNOME Shell can accept Chinese) and disables `kimpanel` so it does not steal the `macOS-ime` classicui theme
 
 ## Known limitations
 
 - On **GNOME Wayland**, some system GTK4 apps still refuse third-party IMs; an X11 session is usually fine.
+- On Wayland, if Search Light cannot show candidates over the Shell, you can temporarily enable [Kimpanel](https://extensions.gnome.org/extension/261/kimpanel/) — but then Kimpanel draws candidates and the `macOS-ime` look goes away.
 - Do not run **IBus** and **Fcitx5** as active frameworks at the same time.
 - A full “zero reboot / zero logout” install is impossible: already-running GUI apps have already read `*_IM_MODULE`. One logout (or reboot) is required.
 - Tray “Deploy” still needs one click on first install unless you run deploy manually — we aim to automate this further.
+- Ubuntu’s stock `im-launch` only starts the IM on **Wayland**. This installer adds `~/.config/autostart/org.fcitx.Fcitx5.desktop` so Fcitx5 also starts on **X11** after login.
 
 ## Contributing
 

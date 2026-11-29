@@ -2,7 +2,9 @@
 """Render macOS-like menu-bar 拼 / A icons for fcitx5-rime tray.
 
 拼 = filled light squircle + dark glyph
-A   = outlined (unfilled) squircle frame + light glyph
+A  = outlined (unfilled) squircle frame + light glyph
+
+Glyphs are drawn relatively large so they stay readable at ~32px tray size.
 """
 import base64
 import io
@@ -36,24 +38,21 @@ def render_square(text, *, filled, size, font):
     cr.paint()
     cr.set_operator(cairo.OPERATOR_OVER)
 
-    inset = size * 0.10
+    inset = size * 0.08
     box_w = size - 2 * inset
     box_h = size - 2 * inset
     radius = size * 0.26
 
     if filled:
-        # macOS CN: light filled squircle, dark glyph
         rounded_rect(cr, inset, inset, box_w, box_h, radius)
         cr.set_source_rgba(0.96, 0.96, 0.97, 1)
         cr.fill()
         cr.set_source_rgba(0.05, 0.05, 0.07, 1)
-        pts = size * 0.34
+        pts = size * 0.42
         weight = 'Bold'
-        limit = size * 0.62
+        limit = size * 0.70
     else:
-        # macOS EN: outlined squircle frame (有框、无填充) + light glyph
-        stroke = max(1.25, size * 0.065)
-        # Keep stroke fully inside the canvas
+        stroke = max(1.5, size * 0.08)
         pad = stroke / 2
         rounded_rect(
             cr,
@@ -68,15 +67,15 @@ def render_square(text, *, filled, size, font):
         cr.set_line_join(cairo.LINE_JOIN_ROUND)
         cr.stroke()
         cr.set_source_rgba(0.98, 0.98, 0.99, 1)
-        pts = size * 0.26 if len(text) >= 3 else size * 0.40
-        weight = 'Medium'
-        limit = size * 0.72
+        pts = size * 0.48
+        weight = 'Bold'
+        limit = size * 0.62
 
     layout = PangoCairo.create_layout(cr)
     layout.set_font_description(Pango.font_description_from_string(f'{font} {weight} {pts}'))
     layout.set_text(text, -1)
     _ink, logical = layout.get_pixel_extents()
-    while (logical.width > limit or logical.height > limit) and pts > 7:
+    while (logical.width > limit or logical.height > limit) and pts > 8:
         pts -= 0.3
         layout.set_font_description(Pango.font_description_from_string(f'{font} {weight} {pts}'))
         _ink, logical = layout.get_pixel_extents()
