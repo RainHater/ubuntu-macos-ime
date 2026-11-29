@@ -1,0 +1,5 @@
+# Never track live LevelDB userdbs or deploy build trees if they appear here
+*.userdb/
+build/
+sync/
+.git/

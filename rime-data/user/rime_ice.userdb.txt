@@ -1,0 +1,560 @@
+# Rime user dictionary export
+#@/db_name	rime_ice
+#@/db_type	userdb
+#@/rime_version	1.8.5
+#@/tick	1805
+#@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
+N	N	0
+啊	a	6
+按	an	1
+安装	an zhuang	14
+安卓	an zhuo	1
+吧	ba	2
+把	ba	18
+把我	ba wo	2
+白边	bai bian	1
+百度	bai du	1
+版本	ban ben	1
+傍边儿	bang bian er	1
+帮我	bang wo	6
+帮助	bang zhu	1
+宝宝	bao bao	1
+保存	bao cun	1
+保护	bao hu	1
+保留	bao liu	1
+备份	bei fen	1
+背景	bei jing	1
+本地	ben di	2
+比	bi	1
+比如	bi ru	1
+比我	bi wo	1
+变	bian	1
+变差	bian cha	2
+变长	bian chang	1
+变成	bian cheng	1
+变大	bian da	2
+变了	bian le	1
+变小了	bian xiao le	1
+编译	bian yi	1
+宾	bin	1
+不	bu	3
+不错	bu cuo	1
+不大	bu da	1
+不低	bu di	1
+不对	bu dui	1
+不饿	bu e	1
+部分	bu fen	1
+不过	bu guo	1
+不好	bu hao	3
+不能	bu neng	4
+不是	bu shi	12
+不像	bu xiang	4
+不行	bu xing	2
+不要	bu yao	4
+不要喝	bu yao he	1
+不宜	bu yi	1
+不一样	bu yi yang	1
+不用	bu yong	2
+不知道	bu zhi dao	1
+不足	bu zu	1
+才是	cai shi	1
+参考	can kao	5
+参数	can shu	2
+仓库	cang ku	5
+操作	cao zuo	1
+测试	ce shi	3
+差	cha	1
+差不多	cha bu duo	1
+茶几	cha ji	0
+茶几那	cha ji na	1
+插件	cha jian	5
+差距	cha ju	1
+查看	cha kan	5
+查看器	cha kan qi	2
+差值	cha zhi	1
+场景	chang jing	3
+超分	chao fen	2
+成	cheng	5
+成本	cheng ben	1
+承担	cheng dan	3
+程序	cheng xu	2
+重新	chong xin	7
+丑	chou	1
+出来	chu lai	1
+出去	chu qu	1
+出现	chu xian	1
+传送	chuan song	1
+纯	chun	1
+纯正	chun zheng	1
+词典	ci dian	2
+词库	ci ku	1
+从头	cong tou	2
+存	cun	1
+打	da	2
+打开	da kai	1
+大写	da xie	2
+代码	dai ma	7
+单	dan	3
+单价	dan jia	1
+但是	dan shi	4
+单通道	dan tong dao	1
+当成	dang cheng	1
+到	dao	13
+到处	dao chu	1
+导出	dao chu	4
+的	de	137
+等你	deng ni	1
+地方	di fang	2
+第一个	di yi ge	1
+点	dian	1
+点歌	dian ge	1
+调用	diao yong	1
+叠加	die jia	1
+顶部	ding bu	1
+丢失	diu shi	1
+动画	dong hua	1
+都	dou	3
+都没	dou mei	1
+都是	dou shi	1
+都有	dou you	1
+读取	du qu	2
+端	duan	1
+对	dui	1
+对比	dui bi	35
+对的	dui de	1
+对了	dui le	1
+对其	dui qi	2
+对于	dui yu	1
+多	duo	1
+多少	duo shao	4
+饿了	e le	0
+饿了不	e le bu	1
+而且	er qie	4
+发	fa	1
+法	fa	1
+发送	fa song	1
+发我	fa wo	2
+翻译	fan yi	1
+放大	fang da	3
+放到	fang dao	3
+方法	fang fa	2
+方式	fang shi	1
+非法	fei fa	1
+份	fen	1
+分	fen	2
+分辨率	fen bian lv	3
+分割	fen ge	2
+分类	fen lei	1
+风格	feng ge	1
+风扇	feng shan	2
+复制	fu zhi	2
+改	gai	3
+改成	gai cheng	9
+改的	gai de	1
+改进	gai jin	1
+改了	gai le	2
+改名	gai ming	3
+改为	gai wei	2
+该怎么	gai zen me	1
+刚刚	gang gang	2
+搞	gao	1
+高	gao	2
+告诉	gao su	1
+高速	gao su	1
+告诉我	gao su wo	3
+个	ge	1
+哥	ge	1
+隔空	ge kong	1
+给出	gei chu	1
+给我	gei wo	5
+给我们	gei wo men	1
+根据	gen ju	1
+更多	geng duo	1
+更好	geng hao	1
+更新	geng xin	1
+工程	gong cheng	3
+工具	gong ju	3
+工作区	gong zuo qu	3
+固定	gu ding	1
+官方	guan fang	22
+还	hai	1
+还不是	hai bu shi	1
+还得是	hai dei shi	1
+还好	hai hao	1
+还会	hai hui	1
+还没	hai mei	1
+还是	hai shi	16
+还需要	hai xu yao	1
+还要	hai yao	1
+还有	hai you	7
+还在	hai zai	1
+函数	han shu	1
+含税	han shui	1
+好	hao	7
+好吧	hao ba	2
+好的	hao de	2
+好点	hao dian	1
+好了	hao le	1
+耗时	hao shi	5
+好像	hao xiang	1
+和	he	33
+和我	he wo	1
+很大	hen da	1
+很多	hen duo	1
+很好	hen hao	1
+红外	hong wai	4
+后	hou	2
+环境	huan jing	1
+会	hui	3
+回复	hui fu	1
+恢复	hui fu	1
+会有	hui you	1
+混合	hun he	1
+集合	ji he	2
+技巧	ji qiao	1
+计算	ji suan	1
+机芯	ji xin	2
+继续	ji xu	5
+加	jia	3
+加到	jia dao	1
+加点	jia dian	1
+加进去	jia jin qu	1
+加快	jia kuai	1
+加了	jia le	2
+加入	jia ru	3
+加上	jia shang	2
+加速	jia su	3
+加一个	jia yi ge	1
+加载	jia zai	3
+简略	jian lve	1
+键盘	jian pan	1
+兼容性	jian rong xing	2
+酱	jiang	1
+降	jiang	1
+脚本	jiao ben	8
+叫什么	jiao shen me	1
+接了	jie le	1
+金额	jin e	2
+进去	jin qu	1
+进入	jin ru	1
+进行	jin xing	2
+经典	jing dian	1
+精度	jing du	1
+就	jiu	3
+旧	jiu	3
+旧版	jiu ban	1
+就很好	jiu hen hao	1
+就是	jiu shi	3
+就图标	jiu tu biao	1
+就行	jiu xing	1
+就有	jiu you	1
+开始	kai shi	4
+开源	kai yuan	1
+看	kan	1
+看不清	kan bu qing	2
+看看	kan kan	1
+看一下	kan yi xia	1
+可以	ke yi	19
+控制	kong zhi	2
+宽度	kuan du	1
+框	kuang	2
+框架	kuang jia	4
+扩展	kuo zhan	1
+拉到	la dao	1
+来	lai	1
+了	le	18
+类似于	lei si yu	2
+里	li	7
+里面	li mian	1
+两个	liang ge	8
+量化	liang hua	1
+劣势	lie shi	1
+另一个	ling yi ge	1
+鹿	lu	1
+吗	ma	31
+吗提案N	ma ti an N	1
+买吃的	mai chi de	1
+慢	man	2
+没	mei	4
+没变	mei bian	2
+美化	mei hua	6
+没加	mei jia	1
+没了	mei le	4
+每秒	mei miao	2
+每天	mei tian	1
+没有	mei you	7
+面	mian	1
+描述	miao shu	2
+名称	ming cheng	1
+命令	ming ling	13
+命名	ming ming	1
+明天	ming tian	3
+名字	ming zi	2
+模式	mo shi	1
+模型	mo xing	46
+目前	mu qian	14
+拿	na	1
+那	na	6
+那个	na ge	2
+那里	na li	1
+那你	na ni	1
+那我	na wo	1
+哪些	na xie	3
+那样	na yang	1
+哪一个	na yi ge	1
+呢	ne	3
+能	neng	4
+能不能	neng bu neng	2
+你	ni	9
+你的	ni de	2
+你觉得	ni jue de	1
+你看一下	ni kan yi xia	1
+你来了	ni lai le	1
+捏	nie	1
+拍点	pai dian	1
+盘	pan	1
+跑	pao	3
+跑得	pao de	1
+配置	pei zhi	2
+批	pi	2
+匹配	pi pei	2
+拼音	pin yin	1
+评测	ping ce	2
+起到	qi dao	1
+启动	qi dong	2
+其他	qi ta	5
+前	qian	1
+切换	qie huan	5
+请	qing	1
+情况	qing kuang	1
+球迷	qiu mi	1
+去	qu	2
+取	qu	1
+区别	qu bie	6
+去掉	qu diao	4
+取消	qu xiao	1
+娶一个	qu yi ge	1
+全部	quan bu	6
+权重	quan zhong	7
+然后	ran hou	7
+热成像	re cheng xiang	2
+热源	re yuan	1
+人物	ren wu	1
+容器	rong qi	1
+如果	ru guo	3
+软件	ruan jian	4
+三分	san fen	1
+删除	shan chu	9
+闪退	shan tui	2
+上	shang	9
+上传	shang chuan	3
+上面	shang mian	1
+上去	shang qu	1
+少量	shao liang	1
+设计器	she ji qi	1
+什么	shen me	19
+生成	sheng cheng	1
+生效	sheng xiao	1
+是	shi	30
+是吧	shi ba	1
+是不是	shi bu shi	5
+是个	shi ge	1
+时候	shi hou	2
+时间	shi jian	2
+视频	shi pin	14
+是什么	shi shen me	7
+试一下	shi yi xia	2
+使用	shi yong	2
+试运行	shi yun xing	1
+收购	shou gou	1
+鼠标	shu biao	1
+输出	shu chu	11
+数据	shu ju	8
+数据集	shu ju ji	1
+书签	shu qian	1
+输入	shu ru	7
+输入法	shu ru fa	8
+双击	shuang ji	1
+睡吧	shui ba	1
+说什么	shuo shen me	1
+搜索	sou suo	1
+速度	su du	2
+算	suan	2
+算子	suan zi	8
+损失	sun shi	1
+他们	ta men	2
+太慢	tai man	1
+太小	tai xiao	1
+太小了	tai xiao le	1
+弹	tan	1
+弹出	tan chu	1
+特别是	te bie shi	1
+提案	ti an	0
+填充	tian chong	2
+跳过	tiao guo	1
+同步	tong bu	5
+通道	tong dao	4
+统一	tong yi	2
+图	tu	2
+图标	tu biao	7
+图片	tu pian	1
+图像	tu xiang	1
+图像分割	tu xiang fen ge	1
+推理	tui li	5
+晚安	wan an	1
+完了	wan le	1
+完全	wan quan	2
+完善	wan shan	1
+网上	wang shang	1
+为	wei	1
+微软	wei ruan	1
+为什么	wei shen me	23
+微信	wei xin	2
+文档	wen dang	4
+文件	wen jian	3
+文件夹	wen jian jia	4
+问题	wen ti	3
+问问	wen wen	1
+问一下	wen yi xia	1
+我	wo	34
+我草	wo cao	1
+我的	wo de	8
+我们	wo men	9
+我是	wo shi	1
+我想	wo xiang	2
+我要	wo yao	5
+我有	wo you	1
+无法	wu fa	3
+洗	xi	1
+细节	xi jie	1
+系统	xi tong	4
+下	xia	2
+下载	xia zai	2
+先	xian	4
+先把	xian ba	1
+显卡	xian ka	3
+显示	xian shi	3
+现在	xian zai	8
+想	xiang	1
+相差	xiang cha	1
+相当于	xiang dang yu	1
+想你	xiang ni	1
+小	xiao	0
+小宝宝	xiao bao bao	2
+效果	xiao guo	22
+小写	xiao xie	1
+写	xie	1
+写到	xie dao	1
+写入	xie ru	1
+写一个	xie yi ge	1
+卸载	xie zai	1
+鞋子	xie zi	1
+新	xin	3
+星	xing	1
+行	xing	1
+修复	xiu fu	2
+修改	xiu gai	7
+修改后	xiu gai hou	1
+修改完	xiu gai wan	1
+需要	xu yao	1
+选择	xuan ze	1
+学习	xue xi	2
+训练	xun lian	39
+压缩	ya suo	1
+研究生	yan jiu sheng	0
+研究生小	yan jiu sheng xiao	1
+样式	yang shi	10
+要	yao	8
+要改	yao gai	1
+也	ye	13
+也好	ye hao	1
+也是	ye shi	1
+也一样	ye yi yang	1
+也有	ye you	1
+一个	yi ge	10
+已经	yi jing	2
+以内	yi nei	1
+一起	yi qi	3
+意思	yi si	1
+一下	yi xia	11
+一些	yi xie	1
+一样	yi yang	7
+一直	yi zhi	1
+应该	ying gai	2
+应该是	ying gai shi	2
+英伟达	ying wei da	2
+英文	ying wen	7
+应用	ying yong	2
+应用程序	ying yong cheng xu	1
+用	yong	4
+永久	yong jiu	1
+又	you	1
+有	you	17
+有道	you dao	2
+有点	you dian	1
+优化	you hua	5
+有没有	you mei you	9
+有什么	you shen me	5
+优势	you shi	3
+有问题	you wen ti	1
+有一个	you yi ge	3
+原	yuan	1
+原来	yuan lai	3
+原始	yuan shi	1
+晕	yun	1
+再	zai	2
+载	zai	1
+造	zao	1
+怎么	zen me	17
+债务	zhai wu	1
+占用	zhan yong	3
+找	zhao	1
+找到	zhao dao	1
+找几个	zhao ji ge	1
+这	zhe	3
+这个	zhe ge	12
+这么差	zhe me cha	1
+这是	zhe shi	1
+这些	zhe xie	1
+这样	zhe yang	4
+这种	zhe zhong	3
+真	zhen	1
+整理	zheng li	2
+蒸馏	zheng liu	4
+值	zhi	1
+只	zhi	3
+只保留	zhi bao liu	1
+支持	zhi chi	2
+直接	zhi jie	4
+之前	zhi qian	1
+只是	zhi shi	1
+执行	zhi xing	2
+只要	zhi yao	1
+中文	zhong wen	9
+主板	zhu ban	2
+注射	zhu she	1
+注释	zhu shi	1
+注销	zhu xiao	1
+注意	zhu yi	1
+转	zhuan	4
+转成	zhuan cheng	1
+转出来	zhuan chu lai	1
+转的	zhuan de	1
+转换	zhuan huan	1
+转速	zhuan su	1
+装	zhuang	1
+状态	zhuang tai	2
+状态栏	zhuang tai lan	9
+桌面	zhuo mian	2
+字	zi	3
+自动化	zi dong hua	1
+自己	zi ji	6
+字体	zi ti	3
+字显示	zi xian shi	1
+最	zui	1
+最后	zui hou	4
+最右边	zui you bian	1
+做	zuo	3
+做到	zuo dao	1
+做好	zuo hao	1
+作用	zuo yong	1

@@ -1,0 +1,3 @@
+patch:
+  schema/name: "拼"
+  switches/@0/states: [ 拼, A ]
