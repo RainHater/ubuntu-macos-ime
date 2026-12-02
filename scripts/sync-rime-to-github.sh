@@ -13,7 +13,52 @@ if ! mkdir "${LOCK_DIR}" 2>/dev/null; then
   log "another sync is running; exit"
   exit 0
 fi
-trap 'rmdir "${LOCK_DIR}" 2>/dev/null || true' EXIT
+FCITX_STOPPED=0
+
+restart_fcitx5() {
+  local fcitx_bin
+  fcitx_bin="$(command -v fcitx5 || true)"
+  [[ -n "${fcitx_bin}" ]] || return 0
+  # Launch in a detached transient unit so systemd oneshot cgroup cleanup won't kill fcitx5.
+  if command -v systemd-run >/dev/null 2>&1 \
+     && systemctl --user is-active default.target >/dev/null 2>&1; then
+    if systemd-run --user --quiet --collect \
+         --property=KillMode=process \
+         --description="Fcitx5 input method" \
+         "${fcitx_bin}" 2>/dev/null; then
+      return 0
+    fi
+  fi
+  setsid "${fcitx_bin}" -d >/dev/null 2>&1 < /dev/null &
+}
+
+stop_fcitx5() {
+  local uid
+  uid="$(id -u)"
+  if command -v fcitx5-remote >/dev/null 2>&1; then
+    fcitx5-remote -e >/dev/null 2>&1 || true
+    for _ in 1 2 3 4 5 6 7 8; do
+      pgrep -u "${uid}" -x fcitx5 >/dev/null || return 0
+      sleep 0.25
+    done
+  fi
+  pkill -u "${uid}" -x fcitx5 2>/dev/null || true
+  for _ in 1 2 3 4 5 6 7 8 9 10 11 12; do
+    pgrep -u "${uid}" -x fcitx5 >/dev/null || return 0
+    sleep 0.25
+  done
+  pkill -9 -u "${uid}" -x fcitx5 2>/dev/null || true
+  sleep 0.5
+}
+
+cleanup() {
+  if [[ "${FCITX_STOPPED}" -eq 1 ]]; then
+    restart_fcitx5 || true
+    FCITX_STOPPED=0
+  fi
+  rmdir "${LOCK_DIR}" 2>/dev/null || true
+}
+trap cleanup EXIT
 
 if [[ ! -d "${RIME_LIVE}" ]]; then
   log "missing live Rime dir: ${RIME_LIVE}"
@@ -43,17 +88,17 @@ export_userdb() {
 }
 # Prefer offline export; if Fcitx holds the LevelDB lock, bounce it briefly.
 if ! export_userdb; then
-  log "userdb locked; briefly restarting fcitx5 for export"
-  pkill -x fcitx5 2>/dev/null || true
-  for _ in 1 2 3 4 5; do
-    pgrep -x fcitx5 >/dev/null || break
-    sleep 0.4
-  done
-  pkill -9 -x fcitx5 2>/dev/null || true
-  sleep 0.5
+  if pgrep -u "$(id -u)" -x fcitx5 >/dev/null 2>&1; then
+    log "userdb locked; briefly restarting fcitx5 for export"
+    FCITX_STOPPED=1
+    stop_fcitx5
+  fi
   export_userdb || true
-  setsid fcitx5 -d >/dev/null 2>&1 < /dev/null &
-  sleep 1
+  if [[ "${FCITX_STOPPED}" -eq 1 ]]; then
+    restart_fcitx5
+    FCITX_STOPPED=0
+    sleep 1
+  fi
 fi
 if [[ ! -s "${EXPORT_TMP}" ]]; then
   newest="$(ls -t "${RIME_LIVE}"/sync/*/rime_ice.userdb.txt 2>/dev/null | head -1 || true)"
