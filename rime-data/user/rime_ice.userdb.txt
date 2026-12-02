@@ -2,7 +2,7 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.8.5
-#@/tick	3321
+#@/tick	3322
 #@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
 N	N	0
 啊	a	9
@@ -638,7 +638,7 @@ N	N	0
 星	xing	1
 行	xing	1
 形成	xing cheng	1
-修复	xiu fu	4
+修复	xiu fu	5
 修改	xiu gai	13
 修改后	xiu gai hou	1
 修改完	xiu gai wan	1
