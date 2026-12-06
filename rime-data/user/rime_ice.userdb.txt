@@ -2,7 +2,7 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.8.5
-#@/tick	3323
+#@/tick	3352
 #@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
 N	N	0
 啊	a	9
@@ -10,7 +10,7 @@ N	N	0
 按	an	1
 按钮	an niu	4
 按照	an zhao	6
-安装	an zhuang	23
+安装	an zhuang	26
 安卓	an zhuo	1
 吧	ba	4
 把	ba	30
@@ -343,6 +343,7 @@ N	N	0
 就行	jiu xing	1
 就有	jiu you	1
 卷积	juan ji	1
+开机	kai ji	1
 开来	kai lai	1
 开始	kai shi	7
 开源	kai yuan	3
@@ -353,7 +354,7 @@ N	N	0
 看一下	kan yi xia	2
 可以	ke yi	39
 可以用	ke yi yong	1
-控制	kong zhi	2
+控制	kong zhi	3
 快点	kuai dian	1
 快捷键	kuai jie jian	3
 宽度	kuan du	1
@@ -368,6 +369,7 @@ N	N	0
 里	li	12
 里面	li mian	3
 练	lian	2
+连接	lian jie	1
 联网	lian wang	1
 两个	liang ge	15
 量化	liang hua	3
@@ -388,14 +390,15 @@ N	N	0
 没变	mei bian	2
 美化	mei hua	6
 没加	mei jia	1
-没了	mei le	4
+没了	mei le	5
 每秒	mei miao	2
 每天	mei tian	1
 梅晓鸥	mei xiao ou	1
 每一	mei yi	1
 每一个	mei yi ge	2
 没用	mei yong	2
-没有	mei you	12
+没有	mei you	13
+密码	mi ma	1
 面	mian	1
 免费	mian fei	1
 描述	miao shu	6
@@ -502,7 +505,7 @@ N	N	0
 设计	she ji	1
 设计器	she ji qi	1
 设置	she zhi	2
-什么	shen me	35
+什么	shen me	37
 什么样	shen me yang	1
 深色	shen se	2
 生成	sheng cheng	5
@@ -525,7 +528,7 @@ N	N	0
 数据	shu ju	17
 数据集	shu ju ji	4
 书签	shu qian	1
-输入	shu ru	7
+输入	shu ru	8
 输入法	shu ru fa	8
 刷新	shua xin	1
 双击	shuang ji	1
@@ -557,7 +560,7 @@ N	N	0
 提示词	ti shi ci	1
 填充	tian chong	2
 跳过	tiao guo	1
-同步	tong bu	5
+同步	tong bu	6
 通道	tong dao	5
 统一	tong yi	4
 图	tu	10
@@ -577,7 +580,7 @@ N	N	0
 网站	wang zhan	1
 为	wei	1
 微软	wei ruan	1
-为什么	wei shen me	41
+为什么	wei shen me	43
 微信	wei xin	3
 纹	wen	1
 文本	wen ben	9
@@ -585,10 +588,10 @@ N	N	0
 稳定	wen ding	1
 文件	wen jian	7
 文件夹	wen jian jia	8
-问题	wen ti	7
+问题	wen ti	9
 问问	wen wen	1
 问一下	wen yi xia	1
-我	wo	62
+我	wo	63
 我草	wo cao	1
 我的	wo de	10
 我家	wo jia	1
@@ -598,7 +601,7 @@ N	N	0
 我想	wo xiang	4
 我要	wo yao	6
 我有	wo you	1
-无法	wu fa	3
+无法	wu fa	4
 呜呜呜	wu wu wu	1
 无忧	wu you	1
 洗	xi	1
@@ -620,6 +623,7 @@ N	N	0
 相加	xiang jia	1
 项目	xiang mu	1
 想你	xiang ni	1
+向日葵	xiang ri kui	1
 小	xiao	1
 小宝宝	xiao bao bao	2
 小功能	xiao gong neng	1
@@ -642,11 +646,11 @@ N	N	0
 修改	xiu gai	13
 修改后	xiu gai hou	1
 修改完	xiu gai wan	1
-需要	xu yao	7
+需要	xu yao	8
 选择	xuan ze	5
 学不到	xue bu dao	1
 学习	xue xi	2
-训练	xun lian	75
+训练	xun lian	76
 呀	ya	1
 压缩	ya suo	1
 研究生	yan jiu sheng	0
@@ -710,6 +714,7 @@ N	N	0
 语言	yu yan	10
 原	yuan	1
 源	yuan	5
+远程	yuan cheng	1
 原来	yuan lai	4
 原始	yuan shi	1
 原图	yuan tu	1
@@ -724,7 +729,7 @@ N	N	0
 在那	zai na	1
 在做	zai zuo	1
 造	zao	1
-怎么	zen me	32
+怎么	zen me	33
 债务	zhai wu	1
 占用	zhan yong	3
 张	zhang	1
@@ -733,7 +738,7 @@ N	N	0
 找几个	zhao ji ge	1
 照片	zhao pian	1
 这	zhe	4
-这个	zhe ge	30
+这个	zhe ge	33
 这里面	zhe li mian	1
 这么	zhe me	2
 这么差	zhe me cha	1
@@ -746,6 +751,7 @@ N	N	0
 真的	zhen de	2
 真实	zhen shi	1
 正	zheng	1
+正常	zheng chang	1
 整个	zheng ge	1
 整理	zheng li	3
 蒸馏	zheng liu	6
@@ -754,7 +760,7 @@ N	N	0
 只保留	zhi bao liu	2
 支持	zhi chi	4
 指定	zhi ding	1
-直接	zhi jie	7
+直接	zhi jie	8
 之前	zhi qian	1
 只是	zhi shi	1
 执行	zhi xing	2
