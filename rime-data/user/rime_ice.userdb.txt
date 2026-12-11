@@ -2,10 +2,10 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.8.5
-#@/tick	4611
+#@/tick	4643
 #@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
 N	N	0
-啊	a	11
+啊	a	12
 安	an	1
 按	an	3
 按钮	an niu	4
@@ -13,7 +13,7 @@ N	N	0
 安装	an zhuang	27
 安卓	an zhuo	1
 吧	ba	6
-把	ba	45
+把	ba	46
 把我	ba wo	2
 白边	bai bian	1
 百度	bai du	1
@@ -52,7 +52,7 @@ N	N	0
 不	bu	8
 不出来	bu chu lai	1
 不错	bu cuo	2
-不大	bu da	1
+不大	bu da	2
 不带	bu dai	1
 不到	bu dao	1
 不低	bu di	1
@@ -86,7 +86,7 @@ N	N	0
 不足	bu zu	1
 才是	cai shi	1
 参考	can kao	11
-参数	can shu	5
+参数	can shu	6
 仓库	cang ku	10
 操作	cao zuo	4
 测试	ce shi	7
@@ -99,7 +99,7 @@ N	N	0
 茶几那	cha ji na	1
 插件	cha jian	6
 差距	cha ju	2
-查看	cha kan	13
+查看	cha kan	14
 查看器	cha kan qi	2
 差值	cha zhi	1
 场景	chang jing	3
@@ -136,6 +136,7 @@ N	N	0
 打	da	2
 达不到	da bu dao	1
 打不开	da bu kai	1
+大差不差	da cha bu cha	1
 达到	da dao	2
 大范围	da fan wei	1
 打开	da kai	2
@@ -144,7 +145,7 @@ N	N	0
 大写	da xie	2
 打印	da yin	3
 代表	dai biao	2
-代码	dai ma	14
+代码	dai ma	15
 带水印	dai shui yin	1
 单	dan	4
 单价	dan jia	1
@@ -155,8 +156,8 @@ N	N	0
 挡住	dang zhu	1
 到	dao	21
 到处	dao chu	1
-导出	dao chu	16
-的	de	334
+导出	dao chu	17
+的	de	335
 德国	de guo	1
 登	deng	1
 等	deng	1
@@ -177,7 +178,7 @@ N	N	0
 丢弃	diu qi	1
 丢失	diu shi	1
 动画	dong hua	1
-都	dou	17
+都	dou	18
 都不	dou bu	1
 都没	dou mei	2
 都是	dou shi	2
@@ -188,8 +189,9 @@ N	N	0
 读取	du qu	7
 端	duan	2
 对	dui	4
-对比	dui bi	75
+对比	dui bi	76
 对的	dui de	1
+堆了	dui le	1
 对了	dui le	1
 对其	dui qi	2
 对我	dui wo	1
@@ -237,7 +239,7 @@ N	N	0
 改为	gai wei	3
 该怎么	gai zen me	5
 干净	gan jing	1
-感觉	gan jue	4
+感觉	gan jue	5
 刚刚	gang gang	4
 刚好	gang hao	2
 搞	gao	1
@@ -289,7 +291,7 @@ N	N	0
 还在	hai zai	2
 函数	han shu	1
 含税	han shui	1
-好	hao	19
+好	hao	20
 好吧	hao ba	2
 好的	hao de	3
 好点	hao dian	2
@@ -419,7 +421,7 @@ N	N	0
 看到	kan dao	1
 看见	kan jian	1
 看看	kan kan	15
-看起来	kan qi lai	3
+看起来	kan qi lai	4
 看守	kan shou	1
 看一下	kan yi xia	3
 抗锯齿	kang ju chi	1
@@ -450,6 +452,7 @@ N	N	0
 炼丹	lian dan	1
 连接	lian jie	1
 联网	lian wang	1
+量	liang	1
 两个	liang ge	22
 量化	liang hua	3
 两篇	liang pian	1
@@ -513,7 +516,7 @@ N	N	0
 哪些	na xie	3
 那些	na xie	1
 那样	na yang	1
-哪一个	na yi ge	12
+哪一个	na yi ge	13
 那种	na zhong	1
 呢	ne	5
 内	nei	3
@@ -551,7 +554,7 @@ N	N	0
 起到	qi dao	1
 启动	qi dong	4
 起来了	qi lai le	1
-其他	qi ta	16
+其他	qi ta	17
 前	qian	1
 浅色	qian se	1
 切换	qie huan	6
@@ -619,11 +622,12 @@ N	N	0
 适合	shi he	1
 时候	shi hou	4
 时间	shi jian	10
+视觉	shi jue	1
 适配	shi pei	1
 视频	shi pin	23
 是什么	shi shen me	21
 是什么意思	shi shen me yi si	1
-试一下	shi yi xia	3
+试一下	shi yi xia	4
 使用	shi yong	3
 试运行	shi yun xing	1
 守	shou	1
@@ -681,7 +685,7 @@ N	N	0
 图像	tu xiang	5
 图像分割	tu xiang fen ge	1
 推荐	tui jian	2
-推理	tui li	19
+推理	tui li	20
 完	wan	1
 晚安	wan an	1
 完了	wan le	6
@@ -690,21 +694,22 @@ N	N	0
 晚上	wan shang	2
 网上	wang shang	1
 网页	wang ye	1
+网易云音乐	wang yi yun yin yue	1
 网站	wang zhan	1
 为	wei	2
 位	wei	1
 微	wei	1
 微软	wei ruan	1
-为什么	wei shen me	54
+为什么	wei shen me	55
 微调	wei tiao	1
-微信	wei xin	4
+微信	wei xin	5
 位置	wei zhi	1
 纹	wen	1
 文本	wen ben	9
 文档	wen dang	5
 稳定	wen ding	1
 文件	wen jian	13
-文件夹	wen jian jia	10
+文件夹	wen jian jia	11
 问题	wen ti	12
 问问	wen wen	1
 问一下	wen yi xia	1
@@ -742,7 +747,7 @@ N	N	0
 像	xiang	1
 想	xiang	2
 相比	xiang bi	1
-相差	xiang cha	1
+相差	xiang cha	2
 相当于	xiang dang yu	1
 相对于	xiang dui yu	2
 想法	xiang fa	1
@@ -754,7 +759,7 @@ N	N	0
 小	xiao	3
 小宝宝	xiao bao bao	2
 小功能	xiao gong neng	1
-效果	xiao guo	85
+效果	xiao guo	89
 小写	xiao xie	1
 写	xie	2
 写到	xie dao	1
@@ -781,7 +786,7 @@ N	N	0
 选择	xuan ze	5
 学不到	xue bu dao	1
 学习	xue xi	2
-训练	xun lian	127
+训练	xun lian	128
 训练完	xun lian wan	1
 呀	ya	1
 压到	ya dao	1
@@ -872,6 +877,7 @@ N	N	0
 在	zai	15
 载	zai	1
 再次	zai ci	1
+在哪	zai na	1
 在那	zai na	1
 在意	zai yi	1
 在做	zai zuo	1
