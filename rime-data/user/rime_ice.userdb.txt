@@ -2,7 +2,7 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.8.5
-#@/tick	8451
+#@/tick	8560
 #@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
 B	B	1
 N	N	0
@@ -18,7 +18,7 @@ N	N	0
 安装	an zhuang	30
 安卓	an zhuo	4
 吧	ba	9
-把	ba	79
+把	ba	80
 把把	ba ba	1
 把我	ba wo	3
 白边	bai bian	1
@@ -30,7 +30,7 @@ N	N	0
 半段	ban duan	1
 办法	ban fa	2
 版权	ban quan	3
-伴奏	ban zou	2
+伴奏	ban zou	7
 搬走	ban zou	1
 傍边儿	bang bian er	1
 绑定	bang ding	2
@@ -52,7 +52,7 @@ N	N	0
 比	bi	7
 比较	bi jiao	1
 蔽日	bi ri	1
-比如	bi ru	15
+比如	bi ru	16
 比我	bi wo	2
 变	bian	7
 变差	bian cha	2
@@ -85,7 +85,7 @@ N	N	0
 不带	bu dai	1
 不到	bu dao	3
 不低	bu di	1
-不对	bu dui	7
+不对	bu dui	9
 不对劲	bu dui jin	1
 不对齐	bu dui qi	1
 不对着	bu dui zhe	1
@@ -102,12 +102,12 @@ N	N	0
 不看	bu kan	1
 不考虑	bu kao lv	1
 不慢	bu man	1
-不能	bu neng	8
+不能	bu neng	9
 不清晰	bu qing xi	1
 不全	bu quan	2
 不是	bu shi	24
 不使用	bu shi yong	1
-部署	bu shu	1
+部署	bu shu	2
 不太好	bu tai hao	1
 不同	bu tong	12
 不稳定	bu wen ding	1
@@ -116,7 +116,7 @@ N	N	0
 不行	bu xing	12
 不需要	bu xu yao	3
 不雅	bu ya	1
-不要	bu yao	14
+不要	bu yao	15
 不要喝	bu yao he	1
 不要加	bu yao jia	1
 不要看	bu yao kan	1
@@ -143,7 +143,7 @@ N	N	0
 参与	can yu	1
 仓库	cang ku	13
 操作	cao zuo	4
-测试	ce shi	16
+测试	ce shi	17
 测一下	ce yi xia	1
 层	ceng	2
 层次分明	ceng ci fen ming	1
@@ -196,6 +196,7 @@ N	N	0
 纯在	chun zai	1
 纯正	chun zheng	1
 纯中文	chun zhong wen	1
+词	ci	1
 词典	ci dian	6
 词库	ci ku	1
 从	cong	1
@@ -228,7 +229,7 @@ N	N	0
 带水印	dai shui yin	1
 单	dan	4
 单价	dan jia	1
-但是	dan shi	12
+但是	dan shi	13
 单通道	dan tong dao	4
 担心	dan xin	1
 单一	dan yi	1
@@ -242,7 +243,7 @@ N	N	0
 到了	dao le	3
 导入	dao ru	1
 导致	dao zhi	1
-的	de	563
+的	de	568
 德国	de guo	1
 登	deng	3
 等	deng	3
@@ -259,7 +260,7 @@ N	N	0
 底噪	di zao	4
 点	dian	7
 点不动	dian bu dong	1
-点歌	dian ge	5
+点歌	dian ge	6
 点击	dian ji	1
 点进去	dian jin qu	1
 电脑	dian nao	2
@@ -291,8 +292,9 @@ N	N	0
 端口	duan kou	1
 对	dui	7
 对比	dui bi	120
+对不	dui bu	1
 对唱	dui chang	1
-对的	dui de	1
+对的	dui de	3
 堆了	dui le	1
 对了	dui le	1
 对其	dui qi	9
@@ -304,7 +306,7 @@ N	N	0
 对于	dui yu	7
 对着	dui zhe	1
 对着门	dui zhe men	1
-对准	dui zhun	1
+对准	dui zhun	2
 多	duo	12
 多久	duo jiu	4
 多少	duo shao	19
@@ -313,13 +315,13 @@ N	N	0
 多语言	duo yu yan	1
 饿了	e le	0
 饿了不	e le bu	1
-而且	er qie	6
+而且	er qie	7
 发	fa	1
 法	fa	2
 发生	fa sheng	2
 发送	fa song	1
 发我	fa wo	4
-发现	fa xian	1
+发现	fa xian	2
 范围	fan wei	3
 翻译	fan yi	36
 方案	fang an	3
@@ -330,11 +332,12 @@ N	N	0
 费	fei	1
 非法	fei fa	1
 份	fen	3
-分	fen	15
+分	fen	16
 分辨率	fen bian lv	28
 分别	fen bie	2
 分到	fen dao	1
 分割	fen ge	2
+分给	fen gei	1
 分开	fen kai	1
 分类	fen lei	3
 粉色	fen se	1
@@ -378,10 +381,10 @@ N	N	0
 个	ge	2
 哥	ge	4
 歌	ge	5
-歌词	ge ci	11
+歌词	ge ci	16
 歌单	ge dan	1
 隔空	ge kong	1
-歌曲	ge qu	4
+歌曲	ge qu	6
 给	gei	8
 给出	gei chu	1
 给我	gei wo	32
@@ -395,7 +398,7 @@ N	N	0
 更新	geng xin	2
 工程	gong cheng	4
 工具	gong ju	6
-功能	gong neng	4
+功能	gong neng	5
 工作区	gong zuo qu	6
 够了	gou le	1
 够吗	gou ma	1
@@ -425,12 +428,12 @@ N	N	0
 还能	hai neng	8
 海权	hai quan	1
 还缺	hai que	1
-还是	hai shi	45
+还是	hai shi	47
 还行	hai xing	1
 还需要	hai xu yao	5
 还要	hai yao	4
 还要好	hai yao hao	1
-还有	hai you	28
+还有	hai you	29
 还在	hai zai	4
 函数	han shu	2
 含税	han shui	1
@@ -447,7 +450,7 @@ N	N	0
 好像	hao xiang	5
 好一点	hao yi dian	4
 合	he	3
-和	he	130
+和	he	134
 河北	he bei	1
 合并	he bing	1
 合唱	he chang	1
@@ -466,13 +469,14 @@ N	N	0
 很好	hen hao	1
 很糊	hen hu	1
 很快	hen kuai	1
-很慢	hen man	3
+很慢	hen man	4
 很忙	hen mang	1
 横	heng	2
 横纹	heng wen	1
 红外	hong wai	19
 后	hou	13
 后处理	hou chu li	1
+后端	hou duan	4
 后面	hou mian	5
 后期	hou qi	3
 后台	hou tai	1
@@ -489,7 +493,7 @@ N	N	0
 环境	huan jing	3
 换一个	huan yi ge	1
 还原	huan yuan	1
-会	hui	23
+会	hui	24
 回	hui	1
 会把	hui ba	1
 会被	hui bei	1
@@ -522,7 +526,7 @@ N	N	0
 机芯	ji xin	16
 继续	ji xu	19
 集训	ji xun	1
-记忆	ji yi	1
+记忆	ji yi	2
 基于	ji yu	1
 给予	ji yu	1
 集中	ji zhong	1
@@ -540,11 +544,12 @@ N	N	0
 加上	jia shang	40
 加上去	jia shang qu	1
 加什么	jia shen me	2
-加速	jia su	7
+加速	jia su	8
 加一个	jia yi ge	13
 加一些	jia yi xie	1
 加载	jia zai	4
 检测	jian ce	1
+检查	jian cha	1
 坚持	jian chi	1
 监督	jian du	2
 简介	jian jie	1
@@ -565,12 +570,13 @@ N	N	0
 脚本	jiao ben	12
 角度	jiao du	1
 叫什么	jiao shen me	2
-接	jie	1
+接	jie	2
 解包	jie bao	4
 结构	jie gou	5
 结果	jie guo	4
 接近	jie jin	2
 解决	jie jue	3
+接口	jie kou	1
 接了	jie le	1
 解码	jie ma	1
 解码器	jie ma qi	1
@@ -580,7 +586,7 @@ N	N	0
 解释	jie shi	1
 结束	jie shu	2
 截图	jie tu	13
-解析	jie xi	1
+解析	jie xi	5
 解压	jie ya	2
 进度	jin du	13
 金额	jin e	2
@@ -601,7 +607,7 @@ N	N	0
 旧版	jiu ban	1
 旧的	jiu de	1
 就很好	jiu hen hao	1
-就是	jiu shi	17
+就是	jiu shi	18
 就图标	jiu tu biao	1
 就行	jiu xing	1
 就有	jiu you	1
@@ -609,13 +615,14 @@ N	N	0
 局域网	ju yu wang	2
 卷积	juan ji	3
 均为	jun wei	1
-开发	kai fa	1
+卡顿	ka dun	1
+开发	kai fa	2
 开机	kai ji	1
 开来	kai lai	1
 开了	kai le	1
 开门	kai men	2
 开启	kai qi	2
-开始	kai shi	16
+开始	kai shi	17
 开一个	kai yi ge	1
 开源	kai yuan	8
 看	kan	12
@@ -636,7 +643,7 @@ N	N	0
 可见	ke jian	1
 可见光	ke jian guang	3
 可能	ke neng	1
-可以	ke yi	116
+可以	ke yi	117
 可以的	ke yi de	2
 可以了	ke yi le	2
 可以吗	ke yi ma	1
@@ -647,7 +654,7 @@ N	N	0
 酷狗	ku gou	1
 块	kuai	1
 快	kuai	1
-快点	kuai dian	1
+快点	kuai dian	2
 快捷键	kuai jie jian	4
 快速	kuai su	3
 宽度	kuan du	1
@@ -747,7 +754,7 @@ N	N	0
 模糊	mo hu	11
 模块	mo kuai	2
 默认	mo ren	2
-模式	mo shi	8
+模式	mo shi	9
 模型	mo xing	210
 模型结构	mo xing jie gou	1
 目	mu	1
@@ -783,7 +790,7 @@ N	N	0
 能	neng	35
 能不能	neng bu neng	4
 能力	neng li	2
-你	ni	59
+你	ni	61
 你的	ni de	7
 你监督	ni jian du	1
 你觉得	ni jue de	4
@@ -838,11 +845,12 @@ N	N	0
 启动	qi dong	5
 起来了	qi lai le	1
 其实	qi shi	1
-其他	qi ta	25
+起始	qi shi	1
+其他	qi ta	26
 前	qian	1
 前期	qian qi	1
 浅色	qian se	1
-切换	qie huan	8
+切换	qie huan	9
 请	qing	6
 情况	qing kuang	2
 轻量	qing liang	2
@@ -864,14 +872,14 @@ N	N	0
 去噪	qu zao	1
 全	quan	1
 圈	quan	1
-全部	quan bu	19
+全部	quan bu	20
 全民	quan min	1
 全体	quan ti	1
 权限	quan xian	2
 权重	quan zhong	10
 确认	que ren	1
 确实	que shi	2
-然后	ran hou	65
+然后	ran hou	66
 让	rang	1
 让他	rang ta	1
 热成像	re cheng xiang	2
@@ -891,7 +899,7 @@ N	N	0
 锐化	rui hua	3
 三分	san fen	1
 三个	san ge	1
-扫码	sao ma	2
+扫码	sao ma	3
 色斑	se ban	1
 色彩	se cai	1
 啥	sha	3
@@ -919,26 +927,27 @@ N	N	0
 设计器	she ji qi	1
 摄像头	she xiang tou	4
 设置	she zhi	5
-深度	shen du	1
+深度	shen du	2
 什么	shen me	79
 什么样	shen me yang	2
 深色	shen se	2
 生	sheng	1
 生成	sheng cheng	16
 生效	sheng xiao	1
-是	shi	127
+声音	sheng yin	1
+是	shi	129
 是吧	shi ba	1
 识别	shi bie	3
 是不是	shi bu shi	35
 是否	shi fou	5
 是个	shi ge	1
 适合	shi he	1
-时候	shi hou	7
+时候	shi hou	8
 时间	shi jian	13
 视觉	shi jue	1
 时刻	shi ke	3
 适配	shi pei	2
-视频	shi pin	29
+视频	shi pin	30
 事情	shi qing	1
 是什么	shi shen me	38
 是什么意思	shi shen me yi si	1
@@ -948,7 +957,7 @@ N	N	0
 使用	shi yong	3
 试运行	shi yun xing	1
 守	shou	1
-首	shou	2
+首	shou	3
 收购	shou gou	2
 手机	shou ji	1
 竖	shu	1
@@ -975,7 +984,7 @@ N	N	0
 思路	si lu	1
 私人	si ren	1
 搜索	sou suo	5
-速度	su du	7
+速度	su du	9
 素颜	su yan	3
 算	suan	5
 算法	suan fa	2
@@ -1010,6 +1019,7 @@ N	N	0
 提示	ti shi	1
 提示词	ti shi ci	2
 填充	tian chong	2
+添加	tian jia	1
 跳过	tiao guo	1
 贴近	tie jin	1
 听	ting	1
@@ -1017,7 +1027,7 @@ N	N	0
 停止	ting zhi	8
 同步	tong bu	7
 通道	tong dao	11
-通过	tong guo	1
+通过	tong guo	2
 统一	tong yi	7
 同一个	tong yi ge	2
 投	tou	1
@@ -1027,6 +1037,7 @@ N	N	0
 图	tu	14
 图标	tu biao	10
 图片	tu pian	8
+突然	tu ran	1
 图像	tu xiang	8
 图像分割	tu xiang fen ge	1
 退后	tui hou	2
@@ -1044,7 +1055,7 @@ N	N	0
 完成	wan cheng	1
 完了	wan le	8
 完美露脸	wan mei lou lian	1
-完全	wan quan	7
+完全	wan quan	8
 完善	wan shan	2
 晚上	wan shang	6
 完整	wan zheng	3
@@ -1074,7 +1085,7 @@ N	N	0
 稳定	wen ding	1
 文件	wen jian	20
 文件夹	wen jian jia	22
-问题	wen ti	16
+问题	wen ti	18
 问问	wen wen	1
 问一下	wen yi xia	1
 我	wo	185
@@ -1142,7 +1153,7 @@ N	N	0
 小魔仙	xiao mo xian	1
 小写	xiao xie	1
 小镇	xiao zhen	1
-写	xie	4
+写	xie	5
 写到	xie dao	1
 写好	xie hao	1
 写好了	xie hao le	1
@@ -1163,7 +1174,8 @@ N	N	0
 星	xing	1
 行	xing	2
 形成	xing cheng	1
-修复	xiu fu	6
+性能	xing neng	1
+修复	xiu fu	8
 修改	xiu gai	19
 修改后	xiu gai hou	1
 修改了	xiu gai le	1
@@ -1209,15 +1221,15 @@ N	N	0
 要在	yao zai	1
 要注意	yao zhu yi	1
 要做	yao zuo	1
-也	ye	41
+也	ye	42
 也好	ye hao	1
 也加上	ye jia shang	1
 也看看	ye kan kan	1
 也可以	ye ke yi	2
 也没	ye mei	1
 也能	ye neng	1
-也是	ye shi	5
-也要	ye yao	4
+也是	ye shi	6
+也要	ye yao	5
 也一样	ye yi yang	1
 也用	ye yong	1
 也有	ye you	2
@@ -1231,7 +1243,7 @@ N	N	0
 移动	yi dong	1
 一对一	yi dui yi	1
 一份	yi fen	1
-一个	yi ge	43
+一个	yi ge	44
 一个是	yi ge shi	1
 一个晚上	yi ge wan shang	1
 一共	yi gong	1
@@ -1244,12 +1256,12 @@ N	N	0
 一起	yi qi	10
 意思	yi si	3
 译文	yi wen	2
-一下	yi xia	45
+一下	yi xia	46
 一些	yi xie	8
 一样	yi yang	17
 一直	yi zhi	3
 一种	yi zhong	1
-音频	yin pin	2
+音频	yin pin	3
 因为	yin wei	2
 音源	yin yuan	2
 音乐	yin yue	7
@@ -1274,13 +1286,13 @@ N	N	0
 有点	you dian	5
 有关	you guan	1
 友好	you hao	1
-优化	you hua	16
+优化	you hua	18
 有没有	you mei you	14
 有什么	you shen me	32
 优势	you shi	4
 有问题	you wen ti	6
-有些	you xie	4
-有一个	you yi ge	6
+有些	you xie	5
+有一个	you yi ge	7
 有用	you yong	3
 有用吗	you yong ma	1
 于	yu	1
@@ -1289,7 +1301,7 @@ N	N	0
 原	yuan	2
 源	yuan	7
 原版	yuan ban	3
-原唱	yuan chang	1
+原唱	yuan chang	3
 远程	yuan cheng	1
 原来	yuan lai	6
 原理	yuan li	1
@@ -1305,7 +1317,7 @@ N	N	0
 云盘	yun pan	2
 运行	yun xing	5
 咋了	za le	1
-再	zai	20
+再	zai	21
 在	zai	27
 载	zai	1
 再次	zai ci	1
@@ -1414,10 +1426,10 @@ N	N	0
 准备	zhun bei	1
 桌面	zhuo mian	7
 桌面端	zhuo mian duan	1
-字	zi	6
+字	zi	7
 自动	zi dong	6
 自动化	zi dong hua	1
-自己	zi ji	14
+自己	zi ji	15
 字幕	zi mu	3
 字体	zi ti	6
 字显示	zi xian shi	1
@@ -1427,6 +1439,7 @@ N	N	0
 走	zou	2
 组合	zu he	1
 最	zui	2
+最初	zui chu	1
 最高	zui gao	1
 最好	zui hao	12
 最合适	zui he shi	1
