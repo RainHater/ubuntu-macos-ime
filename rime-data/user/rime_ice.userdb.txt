@@ -2,7 +2,7 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.8.5
-#@/tick	8687
+#@/tick	8690
 #@/user_id	7bb7aea3-8ca8-44ce-ac91-9658bbcbafa2
 B	B	1
 N	N	0
@@ -764,9 +764,9 @@ N	N	0
 模块	mo kuai	2
 默认	mo ren	2
 模式	mo shi	10
-模型	mo xing	211
+模型	mo xing	212
 模型结构	mo xing jie gou	1
-目	mu	1
+目	mu	2
 目标	mu biao	3
 目录	mu lu	3
 目前	mu qian	94
@@ -1334,7 +1334,7 @@ N	N	0
 运行	yun xing	5
 咋了	za le	1
 再	zai	21
-在	zai	27
+在	zai	28
 载	zai	1
 再次	zai ci	1
 在家	zai jia	1
